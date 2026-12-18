@@ -1,5 +1,3 @@
-# QuestFirebase_0034
-
 ## Halaman Home
 <p align="center">
   <img width="300" alt="Halaman Home" src="https://github.com/user-attachments/assets/b8472c57-5c2e-4d61-8a2d-c1f1ed80b4bc" />
